@@ -1,0 +1,45 @@
+name: Feature request
+description: Suggest a capability that fits the project's scope
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project deliberately stays small. Requests outside the
+        [scope](https://github.com/qingfenglanxinghe/function-plotter#scope) —
+        parametric, polar and implicit curves, symbolic algebra, animation,
+        persistence, accounts — are unlikely to be implemented.
+
+        The most useful request describes the problem being solved, not only the
+        control being proposed.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do
+      description: The task or classroom situation that the current build does not handle.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How you handle it today
+      description: Optional. The current workaround, if there is one.
+    validations:
+      required: false
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: Optional. What the interface should do.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I have read the scope and believe this fits inside it.
+          required: true
+        - label: I searched existing issues for the same request.
+          required: true

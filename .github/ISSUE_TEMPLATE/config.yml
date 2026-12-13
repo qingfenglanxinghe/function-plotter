@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Scope and deliberate exclusions
+    url: https://github.com/qingfenglanxinghe/function-plotter#scope
+    about: Read this before requesting a feature the project intentionally omits.
+  - name: Extending the engine
+    url: https://github.com/qingfenglanxinghe/function-plotter/blob/main/CONTRIBUTING.md
+    about: How to add a mathematical function or an analysis feature.

@@ -115,7 +115,7 @@ Suggested expressions for exercising the engine: `1/(1+exp(-8x))`, `x*sin(1/x)`,
 
 ```
 index.html              All application logic (shared by the web and macOS builds)
-tests/engine.test.js    Engine unit tests, 106 assertions
+tests/engine.test.js    Engine unit tests, 114 assertions
 macos/
   Sources/main.swift    Application shell: window, menus, first-frame fallback
   Sources/Scheme.swift  fp:// resource scheme (shared by shell and test)
@@ -200,7 +200,7 @@ The DMG is the recommended distribution format. The PKG installs to `/Applicatio
 node tests/engine.test.js
 ```
 
-106 assertions covering expression parsing, notation normalisation, viewport transforms, sampling discontinuities, root finding, extrema, intersections, and numerical differentiation. No dependencies are required; the system Node is sufficient.
+114 assertions covering expression parsing, notation normalisation, viewport transforms, sampling discontinuities, root finding, extrema, intersections, and numerical differentiation. No dependencies are required; the system Node is sufficient.
 
 Two assertions exist specifically to prevent known failure modes:
 
@@ -235,8 +235,8 @@ This is a personal project, maintained in spare time.
 
 - Issues are read, but may not receive a timely reply.
 - Feature requests are not guaranteed to be implemented; the scope above is intentional.
-- Bug reports are most useful when they include the exact expression entered, the expected result, and the observed result.
-- Pull requests are welcome for bug fixes, documentation, additional mathematical functions, and test cases.
+- Bug reports are most useful when they include the exact expression entered, the expected result, and the observed result. The [bug report form](.github/ISSUE_TEMPLATE/bug_report.yml) asks for exactly these fields.
+- Pull requests are welcome for bug fixes, documentation, additional mathematical functions, and test cases. [CONTRIBUTING.md](CONTRIBUTING.md) describes the workflow and the constraints a change must respect.
 
 ## License
 

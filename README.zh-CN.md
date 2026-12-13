@@ -115,7 +115,7 @@ x×2÷3     →  x*2/3
 
 ```
 index.html              全部应用逻辑（网页版与 macOS 版共用）
-tests/engine.test.js    引擎单元测试，106 项断言
+tests/engine.test.js    引擎单元测试，114 项断言
 macos/
   Sources/main.swift    应用外壳：窗口、菜单、首帧兜底
   Sources/Scheme.swift  fp:// 资源协议（外壳与测试共用）
@@ -200,7 +200,7 @@ dist/SHA256SUMS.txt
 node tests/engine.test.js
 ```
 
-106 项断言，覆盖表达式解析、符号归一化、视口变换、采样断点、求根、求极值、求交与数值微分。无需安装依赖，系统 Node 即可运行。
+114 项断言，覆盖表达式解析、符号归一化、视口变换、采样断点、求根、求极值、求交与数值微分。无需安装依赖，系统 Node 即可运行。
 
 其中两项断言针对已知失效模式：
 
@@ -235,8 +235,8 @@ swiftc -swift-version 5 -O -o build/verify verify/main.swift Sources/Scheme.swif
 
 - Issue 会被阅读，但不保证及时回复。
 - 功能请求不保证实现；上文的范围界定是有意的。
-- Bug 报告的有效性取决于是否包含三项信息：实际输入的表达式、期望结果、实际结果。
-- 欢迎针对缺陷修复、文档、新增数学函数与测试用例的 Pull Request。
+- Bug 报告的有效性取决于是否包含三项信息：实际输入的表达式、期望结果、实际结果。[问题模板](.github/ISSUE_TEMPLATE/bug_report.yml) 按这三项设计。
+- 欢迎针对缺陷修复、文档、新增数学函数与测试用例的 Pull Request。[CONTRIBUTING.md](CONTRIBUTING.md) 说明了工作流程与改动必须遵守的约束。
 
 ## 许可证
 

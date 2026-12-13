@@ -1,0 +1,73 @@
+name: Bug report
+description: A curve is drawn incorrectly, or an analysis result is wrong
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+
+        Before submitting, confirm the behaviour is inside the project's
+        [scope](https://github.com/qingfenglanxinghe/function-plotter#scope).
+        Three fields make a report actionable: the exact expression, what you
+        expected, and what you saw instead.
+  - type: textarea
+    id: expression
+    attributes:
+      label: Expression
+      description: The exact expression entered. Copy it rather than retyping it.
+      placeholder: "sin(x)/x"
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What should have been drawn or reported.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What was drawn or reported instead, and where on the canvas.
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where it happens
+      options:
+        - Web page (index.html in a browser)
+        - macOS application
+        - Engine only (Expr / Numeric from the console)
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser and version, or macOS version and application build number.
+      placeholder: Safari 18 / macOS 15.1, build 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or additional context
+      description: Optional.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I am running the latest version.
+          required: true
+        - label: This report is inside the documented scope.
+          required: true
+        - label: I searched existing issues for the same problem.
+          required: true
