@@ -2,7 +2,7 @@
 
 一个只做函数图像与图像分析的单文件画板，零依赖。
 
-[English](README.md)
+[在线打开](https://qingfenglanxinghe.github.io/function-plotter/) · [下载 macOS 版](https://github.com/qingfenglanxinghe/function-plotter/releases/latest) · [English](README.md)
 
 ![函数画板界面](docs/fp-2-multi-zh.png)
 
@@ -10,7 +10,7 @@
 
 函数画板绘制一元函数图像，并计算其解析性质——零点、极值、交点、导函数曲线、指定点切线——无需构建步骤、运行时依赖或网络请求。
 
-完整应用为一个约 57 KB 的 HTML 文件，可从本地文件系统、任意静态托管或打包后的 macOS 应用运行。全部分析采用数值方法而非符号推导：结果为在给定容差内收敛的近似值，不给出闭式表达。
+完整应用为一个约 67 KB 的 HTML 文件，可从本地文件系统、任意静态托管或打包后的 macOS 应用运行。全部分析采用数值方法而非符号推导：结果为在给定容差内收敛的近似值，不给出闭式表达。
 
 ## 功能
 
@@ -55,7 +55,7 @@
 
 ### 网页
 
-直接打开 `index.html`，或通过 HTTP 提供该目录：
+在线版本位于 <https://qingfenglanxinghe.github.io/function-plotter/>。本地运行可直接打开 `index.html`，或通过 HTTP 提供该目录：
 
 ```bash
 python3 -m http.server 8000

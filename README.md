@@ -2,7 +2,7 @@
 
 A single-file, dependency-free plotting board for mathematical functions and their analysis.
 
-[简体中文](README.zh-CN.md)
+[Open in browser](https://qingfenglanxinghe.github.io/function-plotter/) · [Download for macOS](https://github.com/qingfenglanxinghe/function-plotter/releases/latest) · [简体中文](README.zh-CN.md)
 
 ![Function Plotter](docs/fp-2-multi.png)
 
@@ -10,7 +10,7 @@ A single-file, dependency-free plotting board for mathematical functions and the
 
 Function Plotter renders graphs of single-variable functions and computes their analytical properties — roots, extrema, intersections, derivative curves, and tangent lines — without a build step, runtime dependencies, or network requests.
 
-The complete application is one HTML file of approximately 57 KB. It runs from the local filesystem, from any static host, or as a packaged macOS application. All analysis is numerical rather than symbolic: results are computed to a tolerance, not derived in closed form.
+The complete application is one HTML file of approximately 67 KB. It runs from the local filesystem, from any static host, or as a packaged macOS application. All analysis is numerical rather than symbolic: results are computed to a tolerance, not derived in closed form.
 
 ## Features
 
@@ -55,7 +55,7 @@ Internet Explorer is not supported. The macOS build requires macOS 12 or later.
 
 ### Web
 
-Open `index.html` directly, or serve the directory over HTTP:
+The hosted version runs at <https://qingfenglanxinghe.github.io/function-plotter/>. To run it locally, open `index.html` directly, or serve the directory over HTTP:
 
 ```bash
 python3 -m http.server 8000
